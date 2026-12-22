@@ -91,7 +91,3 @@ NOTES FOR THE ASSIGNMENT
 - Use train_test_split to split data
 - Use .fit() to train and .predict() to predict
 - Use accuracy_score to check results
-
-==========================================================
-END OF DOCUMENT
-==========================================================
